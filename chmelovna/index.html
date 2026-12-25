@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chmelovna — Regionální restaurace &amp; čepované pivo</title>
+<meta name="description" content="Restaurace Chmelovna — poctivá regionální kuchyně a skvěle ošetřené čepované pivo. Otevřeno denně 11:00–23:00. Rezervace: +420 606 778 868.">
+<meta property="og:title" content="Chmelovna — Regionální restaurace">
+<meta property="og:description" content="Poctivá regionální kuchyně, čepované pivo, platba hotově, kartou, přes Qerko i Bitcoin Lightning. Otevřeno Po–Ne 11:00–23:00.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Chmelovna",
+  "servesCuisine": "Czech Regional",
+  "telephone": "+420606778868",
+  "email": "info@chmelovna.com",
+  "openingHours": "Mo-Su 11:00-23:00"
+}
+</script>
+<style>
+  :root { --bg:#161310; --card:#211c17; --ink:#f5efe6; --muted:#bcae9c; --gold:#d49b38; --gold2:#b57e22; --border:#352d25; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  header { border-bottom:1px solid var(--border); background:rgba(22,19,16,.95); position:sticky; top:0; z-index:20; }
+  .nav { max-width:1080px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; justify-content:space-between; }
+  .brand { font-size:1.35rem; font-weight:800; color:var(--gold); letter-spacing:0.04em; text-transform:uppercase; }
+  .links { display:flex; gap:20px; align-items:center; }
+  .links a { color:var(--muted); text-decoration:none; font-size:0.95rem; font-weight:500; }
+  .btn { background:var(--gold); color:#161310 !important; padding:10px 20px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block; }
+  .btn:hover { background:var(--gold2); }
+  .hero { padding:92px 24px; text-align:center; background:radial-gradient(circle at top, #312516 0%, #161310 70%); }
+  .hero-in { max-width:780px; margin:0 auto; }
+  .pill { display:inline-block; border:1px solid var(--gold); color:var(--gold); padding:5px 14px; border-radius:999px; font-size:0.85rem; margin-bottom:20px; }
+  h1 { font-size:clamp(2.2rem, 4.5vw, 3.4rem); line-height:1.12; margin-bottom:18px; }
+  .hero p { color:var(--muted); font-size:1.1rem; margin-bottom:30px; }
+  .cta { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .btn-ghost { background:transparent; color:var(--ink) !important; border:1px solid var(--border); }
+  section { max-width:1080px; margin:0 auto; padding:68px 24px; }
+  h2 { font-size:1.9rem; margin-bottom:10px; color:var(--gold); }
+  .sub { color:var(--muted); margin-bottom:32px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:22px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; }
+  .card h3 { margin-bottom:10px; font-size:1.15rem; }
+  .card p { color:var(--muted); font-size:0.95rem; }
+  .info-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:36px; }
+  .kv { margin-bottom:16px; }
+  .kv span { display:block; font-size:0.82rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.06em; }
+  footer { border-top:1px solid var(--border); padding:28px 24px; text-align:center; color:var(--muted); font-size:0.9rem; }
+  @media (max-width:760px) { .info-grid { grid-template-columns:1fr; } .links a:not(.btn) { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">Chmelovna</div>
+    <div class="links">
+      <a href="#kuchyne">Kuchyně / Kitchen</a>
+      <a href="#kontakt">Kontakt &amp; Rezervace</a>
+      <a href="tel:+420606778868" class="btn">Rezervace: +420 606 778 868</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="max-width:none;">
+  <div class="hero-in">
+    <span class="pill">Otevřeno denně 11:00 – 23:00 · Open Daily</span>
+    <h1>Poctivá regionální kuchyně &amp; perfektně čepované pivo</h1>
+    <p>Authentic regional cuisine, fresh draft beer, and warm hospitality every day of the week. Platba kartou, Qerko i Bitcoin (Lightning).</p>
+    <div class="cta">
+      <a href="tel:+420606778868" class="btn">Rezervovat stůl / Book a Table</a>
+      <a href="mailto:info@chmelovna.com?subject=Rezervace%20stolu%20-%20Chmelovna" class="btn btn-ghost">Napsat e-mail / Email Us</a>
+    </div>
+  </div>
+</section>
+
+<section id="kuchyne">
+  <h2>Co u nás najdete</h2>
+  <p class="sub">Denní polední menu, stálý jídelní lístek z čerstvých surovin a pivní speciály.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Regionální kuchyně</h3>
+      <p>Klasické české i moderní pokrmy připravené z lokálních surovin, denní obědová nabídka i večerní speciality k pivu.</p>
+    </div>
+    <div class="card">
+      <h3>Čepované pivo</h3>
+      <p>Pečlivě ošetřené čepované pivo ve správné teplotě, ideální pro posezení s přáteli i firemní večery.</p>
+    </div>
+    <div class="card">
+      <h3>Pohodlná platba &amp; Qerko</h3>
+      <p>Rychlá platba u stolu přes Qerko, platební karty, hotovost i platba Bitcoinem (Lightning Network).</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" style="padding-top:12px;">
+  <div class="info-grid">
+    <div>
+      <h2>Kontakt &amp; Otevírací doba</h2>
+      <p class="sub" style="margin-bottom:20px;">Pro rezervace pro větší skupiny nebo soukromé akce nám zavolejte nebo napište.</p>
+      <div class="kv"><span>Otevírací doba / Opening Hours</span>Pondělí – Neděle: 11:00 – 23:00</div>
+      <div class="kv"><span>Telefon / Phone</span><a href="tel:+420606778868" style="color:var(--ink); font-weight:700;">+420 606 778 868</a></div>
+      <div class="kv"><span>E-mail</span><a href="mailto:info@chmelovna.com" style="color:var(--gold); font-weight:600;">info@chmelovna.com</a></div>
+    </div>
+    <div style="display:flex; flex-direction:column; justify-content:center; gap:14px; background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:28px;">
+      <h3>Rychlá rezervace</h3>
+      <p style="color:var(--muted); font-size:0.95rem;">Zavolejte přímo na recepci restaurace nebo pošlete poptávku e-mailem.</p>
+      <a href="tel:+420606778868" class="btn" style="text-align:center;">Zavolat +420 606 778 868</a>
+      <a href="mailto:info@chmelovna.com?subject=Rezervace%20-%20Chmelovna" class="btn btn-ghost" style="text-align:center;">info@chmelovna.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>&copy; 2026 Restaurace Chmelovna · Otevřeno denně 11:00–23:00 · +420 606 778 868</footer>
+</body>
+</html>
